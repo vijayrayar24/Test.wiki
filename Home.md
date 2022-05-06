@@ -8,7 +8,10 @@ _Hi Vijay!!_
 
 | Si.No. | Name of the Student | Photo |
 | ------ | ------------------- | ----- | 
-| 1 | Vijay Rayar|
+| 1 | Vijay Rayar|<img src="https://user-images.githubusercontent.com/93024816/167104643-51d568a6-e548-40ca-aad4-e071a15946ae.JPG" width="100" height="100"/> |
 | 2 | Sushant Jadhav|
 | 3 | Sachidanand Bhat|
 | 4 | Abhinay Gupta|
+## Problem Definition Version 1
+Design Automatic crushing Machine
+### Problem Definition Version 1
